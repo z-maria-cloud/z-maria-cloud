@@ -10,7 +10,7 @@ I'm a part-time student looking for a job!
 
 I'm cleaning up some personal projects to finally upload them on Github.
 
-I'm writing some Wordpress themes.
+I'm also learning React as well as Rust.
 
 ## My pros
 
@@ -28,11 +28,9 @@ I'm writing some Wordpress themes.
 
 ## My cons
 
-**I still have to learn at least one modern web framework.** I'm learning React, but it's hard to find a use case for it in my projects when simpler tools do the job.
-
 **I do not think Leetcode is useful.** I would rather learn how to solve real-world problems.
 
-**I still haven't done any CI/CD.** But I did start to write automatic tests. (Should be a good start I think)
+**I'm not yet very comfortable with CI/CD.** But I did start to write automatic tests. (Should be a good start I think)
 
 **I do not know how to deal with complex security issues.** I sanitize user input and I choose strong passwords, but I'm not learning how to become a security professional. I'll have to leave that to someone else.
 
