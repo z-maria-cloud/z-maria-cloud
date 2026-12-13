@@ -10,7 +10,7 @@ I'm a part-time student looking for a job!
 
 I'm cleaning up some personal projects to finally upload them on Github.
 
-I'm also learning React as well as Rust.
+I'm also learning React as well as C.
 
 ## My pros
 
